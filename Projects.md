@@ -1,5 +1,4 @@
-The metadata analytics projects currently underway can be found here. The projects can be classified into three research areas within metadata analytics: practices, archives, and metrics. 
-[3 Research Streams.pptx](https://github.com/sebratt/metadata-analytics/files/10711521/3.Research.Streams.pptx)
+The metadata analytics projects currently underway can be found here. The projects can be classified into [three areas within metadata analytics](https://docs.google.com/presentation/d/1Pa9pvtrGRKsrqa8SjDBPgVavpFse4Ij4HWVKR4ujq2Q/present?slide=id.gfe7925645c_0_0): practices, archives, and metrics.
 
 # Projects
 The current projects use big metadata from GenBank and other large open research databases to understand the scholarly communication process, knowledge diffusion, and activity related to the evolution of scientific ideas, collaboration and intellectual networks, and use/impact metrics for datasets.
@@ -14,5 +13,5 @@ Datasets are produced by scientists all over the world, who deposit data to inte
 4. **Collaboration capacity: What factors influence scientists gaining new collaborators?** 
 In this project, we measure the relationship of social network position, collaboration dynamics, career factors, and funding on the probability of scientists to gain new collaborators. We analyze the scientists with high, low, and mid-level performance to uncover the ways that social and institutional structures influence scientific careers. We ask: What are the impacts of gaining new collaborators on productivity, novelty, and knowledge diffusion?
 
-
- 
+![3 streams of research: practices, archives, and metrics](https://arizona.box.com/s/8iqduhboja1c8wjxga1wx4td3uexl6m5)
+![3 streams of research: practices, archives, and metrics](https://arizona.box.com/s/9wtaazpfwj8jw48z74tylq7gtfvd2zwq)
