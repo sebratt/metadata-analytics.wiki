@@ -14,5 +14,5 @@ Datasets are produced by scientists all over the world, who deposit data to inte
 4. **Collaboration capacity: What factors influence scientists gaining new collaborators?** 
 In this project, we measure the relationship of social network position, collaboration dynamics, career factors, and funding on the probability of scientists to gain new collaborators. We analyze the scientists with high, low, and mid-level performance to uncover the ways that social and institutional structures influence scientific careers. We ask: What are the impacts of gaining new collaborators on productivity, novelty, and knowledge diffusion?
 
-%![3 Research Streams](https://user-images.githubusercontent.com/15001876/218211701-c228ffcf-0b9e-45b9-a5a7-cfa644a1f827.jpg)
+[//]:  ![3 Research Streams](https://user-images.githubusercontent.com/15001876/218211701-c228ffcf-0b9e-45b9-a5a7-cfa644a1f827.jpg)
 ![3 Research Streamsimages](https://user-images.githubusercontent.com/15001876/218211988-460fae34-2e17-4146-8acb-46b47137de78.jpg)
