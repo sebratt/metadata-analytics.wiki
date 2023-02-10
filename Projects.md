@@ -1,0 +1,18 @@
+The metadata analytics projects currently underway can be found here. The projects can be classified into three research areas within metadata analytics: practices, archives, and metrics. 
+[3 Research Streams.pptx](https://github.com/sebratt/metadata-analytics/files/10711521/3.Research.Streams.pptx)
+
+# Projects
+The current projects use big metadata from GenBank and other large open research databases to understand the scholarly communication process, knowledge diffusion, and activity related to the evolution of scientific ideas, collaboration and intellectual networks, and use/impact metrics for datasets.
+
+1. **Equity in the international production of research datasets**
+Datasets are produced by scientists all over the world, who deposit data to international research data repositories. The datasets are then (re)used to pursue scientific knowledge, develop scientific innovations, and shape the allocation of resources to support further discovery. However: the infrastructures for producing and sharing data are skewed toward western nations who possess the resources and historical cyberinfrastructure (e.g. computing systems, data repositories) to produce and share research data. This project describes the volume of data produced by geographic regions and analyzes the international distribution of labor on datasets in biomedical research and genomics. We also take a critical perspective in this project to focus on power and influence of gatekeepers and industry actors on shaping the production and diffusion of knowledge in data-intensive science. **Data **: GenBank, NCBI Taxonomy. **Skills to have:** python, R, statistics. **Skills you will learn**: Social network analysis, visualization in R. Helpful to have: machine learning, computer science background, sociology of science, economics of science, and/or related (ish!) interests. 
+
+2. **Do scientists of a feather flock together? Teams composition in response to public health outbreaks**
+
+3. **Division of labor on research datasets: Do flat teams with computational-domain expertise accelerate science?**
+
+4. **Collaboration capacity: What factors influence scientists gaining new collaborators?** 
+In this project, we measure the relationship of social network position, collaboration dynamics, career factors, and funding on the probability of scientists to gain new collaborators. We analyze the scientists with high, low, and mid-level performance to uncover the ways that social and institutional structures influence scientific careers. We ask: What are the impacts of gaining new collaborators on productivity, novelty, and knowledge diffusion?
+
+
+ 
