@@ -9,8 +9,9 @@ The current projects use big metadata from GenBank and other large open research
 
 Datasets are produced by scientists all over the world, who deposit data to international research data repositories. The datasets are then (re)used to pursue scientific knowledge, develop scientific innovations, and shape the allocation of resources to support further discovery. However: the infrastructures for producing and sharing data are skewed toward western nations who possess the resources and historical cyberinfrastructure (e.g. computing systems, data repositories) to produce and share research data. This project describes the volume of data produced by geographic regions and analyzes the international distribution of labor on datasets in biomedical research and genomics. We also take a critical perspective in this project to focus on power and influence of gatekeepers and industry actors on shaping the production and diffusion of knowledge in data-intensive science. 
 * `Data`: GenBank, NCBI Taxonomy. 
-* **Skills preferred:** python, R, statistics. 
-* **Skills you will learn**: Social network analysis, visualization in R. Helpful to have: machine learning, computer science background, sociology of science, economics of science, and/or related interests. 
+* `Skills/tools`: python, R, linux, statistics, data visualization
+* `Skills you will learn`: Social network analysis, visualization in R. 
+**Helpful to have:** interests in data science, sociology of science, economics of science, and/or related interests. 
 
 
 2. **Division of labor on research datasets** 
