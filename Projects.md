@@ -12,17 +12,14 @@ Datasets are produced by scientists all over the world, who deposit data to inte
 * `Skills/tools preferred`: python, R, linux, statistics, data visualization
 * `Skills you will learn`: Social network analysis, visualization in R
 
-**Helpful to have:** interests in data science, sociology of science, economics of science, and/or related interests. 
-
-
-2. **Division of labor on research datasets** 
+## 2. **Division of labor on research datasets** 
 
 Do flat teams with computational-domain expertise accelerate science? The composition of teams in science is crucial for effectiveness and innovation. The dataset division of labor can be accessed using CRediT role taxonomy to analyze the division of labor on scientific teams, and the extent to which structural properties influence team dynamics and outputs. We ask: Do flat teams versus hierarchical teams produce [data-to-knowledge (D2K)] (https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.253) at an accelerated rate? We also look at the composition of scientific teams in response to public health outbreaks, asking: Do birds of a feather flock together to address global health crises? That is: What are the assortativity patterns associated with outbreak responses?
 * `Data`: GenBank, NCBI Taxonomy, CrediT taxonomy
 * `Skills/tools preferred`: python, R, linux, statistics, data visualization
 * `Skills you will learn`: Social network analysis, visualization in R and gephi
 
-3. **Topic-switching in science and the impacts on data-intensive knowledge production**
+## 3. **Topic-switching in science and the impacts on data-intensive knowledge production**
 
 We are not going to understand the full range of factors influencing why scientists change their topics. But: we can look at structural patterns, and use their network position to understand its influence successful topic-switching scientists. During pandemics, scientists may leave a topic to work on an urgent social issue (mis/disinformation) or public health crisis (COVID-19). What structural and methodological factors influence the successful "pivot" to avoid the pivot penalty in scientists careers? What are the impacts of topic-switching en mass on the distribution of scientific knowledge production? In this project, we use computational and bibliometric methods to analyze the social networks and scientific products of scientists to examine the network antecedents and impacts on scientific knowledge. We also investigate if topic-switching increases the "[Collaboration Capacity (CC)](https://direct.mit.edu/qss/article/3/1/174/109459/The-structural-shift-and-collaboration-capacity-in)" of scientists (i.e., gaining new collaborators).
 We can measure the relationship of social network position, collaboration dynamics, career factors, and funding on the probability of scientists to gain new collaborators. We analyze the scientists with high, low, and mid-level performance to uncover the ways that social and institutional structures influence scientific careers. We ask: What are the impacts of gaining new collaborators on productivity, novelty, and knowledge diffusion? 
@@ -31,4 +28,5 @@ We can measure the relationship of social network position, collaboration dynami
 * `Skills/tools preferred`: python, R, linux, data mining, web scraping, statistics
 * `Skills you will learn`: Social network analysis concepts and functions
 
+For all projects, it is **helpful to have:** interests in data science, sociology of science, economics of science, and/or related interests. 
 <!-- ![3 Research Streams](https://user-images.githubusercontent.com/15001876/218211701-c228ffcf-0b9e-45b9-a5a7-cfa644a1f827.jpg) -->
