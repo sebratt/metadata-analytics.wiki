@@ -28,5 +28,5 @@ We can measure the relationship of social network position, collaboration dynami
 * `Skills/tools preferred`: python, R, linux, data mining, web scraping, statistics
 * `Skills you will learn`: Social network analysis concepts and functions
 
-For all projects, it is **helpful to have:** interests in data science, sociology of science, economics of science, and/or related interests. 
+For all projects, it is **helpful to have:** interests in data science, sociology of science, economics of science, or related interests. Send a 3 paragraph (500 word) description ("abstract") to Dr. Bratt's (sebratt [at] arizona [dot] edu) to discuss your ideas! 
 <!-- ![3 Research Streams](https://user-images.githubusercontent.com/15001876/218211701-c228ffcf-0b9e-45b9-a5a7-cfa644a1f827.jpg) -->
