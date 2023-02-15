@@ -1,1 +1,4 @@
-Welcome to the Metadata Analytics Lab wiki! 
+# Welcome to the Metadata Analytics Lab wiki!
+Here you will find a description of[current projects](https://github.com/sebratt/metadata-analytics/wiki/Projects) and instructions for [getting started](https://github.com/sebratt/metadata-analytics/wiki/Getting-Started-with-Metadata-Analytics) if you are new to the lab. The overarching goal of the research is to leverage the big metadata from data repositories and trace data to investigate the structures and dynamics of collaboration networks. We analyze the impact of collaboration networks on scientific capacity, equity in global science production, and knowledge diffusion. Projects in the lab focus in three main areas: Cyberinfrastructure-Enabled Scientific Collaboration Practices, Metrics for the Social Good, and Community Data Archives.
+![3 Research Streams images](https://user-images.githubusercontent.com/15001876/219205011-bfe7734c-0bbb-4bce-8734-e9934be74baf.jpg)
+ 
