@@ -1,5 +1,6 @@
 # How to write good research questions
 By: ChatGPT and Sarah Bratt
+
 Writing good research questions is crucial for any research project because they guide the researcher's investigation and provide focus for the study. Here are some guidelines for writing good research questions:
 
 Start with a broad topic: Begin by identifying a general topic that you are interested in exploring. This could be a topic that you are passionate about or something that is relevant to your field of study.
