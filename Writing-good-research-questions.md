@@ -15,6 +15,6 @@ Writing good research questions is crucial for any research project because they
 
 6. **Consider the scope of your research:** Consider the scope of your research when developing research questions. Ensure that your research questions are manageable and can be answered within the time and resources available.
 
-7. **Seek feedback: **Seek feedback from your colleagues, mentors, or peers to refine your research questions. Feedback can help you identify any potential problems with your research questions and suggest ways to improve them.
+7. **Seek feedback:** Seek feedback from your colleagues, mentors, or peers to refine your research questions. Feedback can help you identify any potential problems with your research questions and suggest ways to improve them.
 
 Overall, good research questions are specific, answerable, relevant, and feasible. Following these guidelines will help you develop strong research questions that will guide your investigation and contribute to the field of study.
