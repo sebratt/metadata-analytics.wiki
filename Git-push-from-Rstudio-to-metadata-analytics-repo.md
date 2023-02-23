@@ -11,4 +11,7 @@ Here are the step by step instructions to push to our GitHub sebratt/metadata-an
 
 If it says MAIN it worked (most likely)! Check the main repo to see if the file updated (e.g., the metadata message says "updated 1 minute ago")
 
-See this video for a step-by-step overview of the abovementioned process: https://youtu.be/Q-3uZofbv0E
+Video of step-by-step overview of the GitHub Push using RStudio process: 
+![github cover](https://user-images.githubusercontent.com/15001876/220791485-f222a0a6-be4a-4d1b-9cd5-8303bf295e64.JPG)
+
+https://youtu.be/Q-3uZofbv0E
