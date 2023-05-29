@@ -1,0 +1,5 @@
+We will use _batch processing _in the lab projects. You will use the HPC to do batch processing. According the UArizona's confluence center:
+
+"HPC is an acronym for High Performance Computing and is often used interchangeably with supercomputing. As a UArizona affiliate, you can be [sponsored by a faculty member](https://public.confluence.arizona.edu/display/UAHPC/Account+Creation#AccountCreation-SponsoredHPCAccountInstructionsSponsoredHPCAccountInstructions) ([faculty members can sponsor themselves](https://public.confluence.arizona.edu/display/UAHPC/Account+Creation#AccountCreation-PIAccountInstructionsPIAccountInstructions)) to receive free access to our three supercomputers Puma, Ocelote, and ElGato. These are clusters of computers that are housed in the lower level of the UITS building and are available for your analyses."
+
+https://public.confluence.arizona.edu/display/UAHPC/Running+Jobs+with+SLURM
