@@ -18,7 +18,7 @@ Do flat teams with computational-domain expertise accelerate science? The compos
 * `Skills/tools preferred`: python, R, linux, statistics, data visualization
 * `Skills you will learn`: Social network analysis, visualization in R and gephi
 
-<!-- ## 3. **Topic-switching: How does intellectual migration impact knowledge production and scientific careers?**
+<!-- ## 3. **Topic-switching: How does intellectual migration impact knowledge production and scientific careers?** -->
 
 We are not going to understand the full range of factors influencing why scientists change their topics. But: we can look at structural patterns, and use their network position to understand its influence successful topic-switching scientists. During pandemics, scientists may leave a topic to work on an urgent social issue (mis/disinformation) or public health crisis (COVID-19). What structural and methodological factors influence the successful "pivot" to avoid the pivot penalty in scientists careers? What are the impacts of topic-switching en mass on the distribution of scientific knowledge production? In this project, we use computational and bibliometric methods to analyze the social networks and scientific products of scientists to examine the network antecedents and impacts on scientific knowledge. We also investigate if topic-switching increases the "[Collaboration Capacity (CC)](https://direct.mit.edu/qss/article/3/1/174/109459/The-structural-shift-and-collaboration-capacity-in)" of scientists (i.e., gaining new collaborators).
 We can measure the relationship of social network position, collaboration dynamics, career factors, and funding on the probability of scientists to gain new collaborators. We analyze the scientists with high, low, and mid-level performance to uncover the ways that social and institutional structures influence scientific careers. We ask: What are the impacts of gaining new collaborators on productivity, novelty, and knowledge diffusion? 
@@ -34,7 +34,6 @@ Scientific communities are the key part of science in the data-intensive age. Ye
  We have a disambiguation problem for software mentions in scientific literature.  There is no "gold standard dataset" so we have to manually annotate a training set to evaluate our model. Students' roles: We need students to create a corpus of annotated software mentions to assist with disambiguating the software entities. We will then work with a CS professor to train a disambiguation model for the software entities. Once disambiguated, the software entities will be analyzed for the location in a paper in which they are cited. We will be working with a CS professor to train a disambiguation model for the software entities. 
 
 * `Data`: We are using the [Chan Zuckerburg software citation mentions](https://github.com/chanzuckerberg/software-mentions). 
-Students' roles: We need students to create a corpus of annotated software mentions to assist with disambiguating the software entities. 
 * `Skills/tools preferred`: python, R, linux, data mining, web scraping, statistics
 * `Skills you will learn`: Disambiguation concepts, manual annotation, Machine Learning 
 
