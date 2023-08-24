@@ -33,9 +33,11 @@ Scientific communities are the key part of science in the data-intensive age. Ye
 ## 5. Using Machine Learning to Disambiguate Software Entity Mentions in PubMed Central (PMC) Papers
  We have a disambiguation problem for software mentions in scientific literature.  There is no "gold standard dataset" so we have to manually annotate a training set to evaluate our model. Students' roles: We need students to create a corpus of annotated software mentions to assist with disambiguating the software entities. We will then work with a CS professor to train a disambiguation model for the software entities. 
 
-*`Data`*: We are using the [Chan Zuckerburg software citation mentions](https://github.com/chanzuckerberg/software-mentions). 
+*`Data`: We are using the [Chan Zuckerburg software citation mentions](https://github.com/chanzuckerberg/software-mentions). 
 Students' roles: We need students to create a corpus of annotated software mentions to assist with disambiguating the software entities. We will then work with a CS professor to train a disambiguation model for the software entities. 
-*`Data Analysis`*: Once disambiguated, the software entities will be analyzed for the location in a paper in which they are cited.
+
+*`Data Analysis`: Once disambiguated, the software entities will be analyzed for the location in a paper in which they are cited.
+
 * `Skills/tools preferred`: python, R, linux, data mining, web scraping, statistics
 * `Skills you will learn`: Disambiguation concepts, manual annotation, Machine Learning 
 
