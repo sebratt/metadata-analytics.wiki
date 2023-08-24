@@ -4,7 +4,7 @@ The driving objective of the project is to help scientists do better, more equit
 # Projects
 The current projects use big metadata from GenBank and other large open research databases to understand the scholarly communication process, knowledge diffusion, and activity related to the evolution of scientific ideas, collaboration and intellectual networks, and use/impact metrics for datasets.
 
-## 1. ** Mapping the Global "Supply Chain" of Genomics Research Datasets** <!-- Quantifying "Skew" in the Global Production -->
+## 1. **Mapping the Global "Supply Chain" of Genomics Research Datasets** <!-- Quantifying "Skew" in the Global Production -->
 
 Datasets are produced by scientists all over the world, who deposit data to international research data repositories. The datasets are then (re)used to pursue scientific knowledge, develop scientific innovations, and shape the allocation of resources to support further discovery. However: the infrastructures for producing and sharing data are skewed toward western nations who possess the resources and historical cyberinfrastructure (e.g. computing systems, data repositories) to produce and share research data. Drawing from a novel source of data, the ['big metadata' ](https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/pra2.2017.14505401005) from GenBank, this project describes the volume of data produced by geographic regions and analyzes the international distribution of labor on datasets in biomedical research and genomics. We also take a critical perspective in this project to focus on power and influence of gatekeepers and industry actors on shaping the production and diffusion of knowledge in data-intensive science. 
 * `Data`: GenBank, NCBI Taxonomy, S&T capacity index
