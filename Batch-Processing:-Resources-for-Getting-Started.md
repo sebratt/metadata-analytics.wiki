@@ -1,6 +1,6 @@
 **We will use _batch processing_ in some of the lab projects** You will use the HPC shell (shell.hpc.arizona.edu) to do batch processing. 
 
-Here is a link to a tutorial on how to write and run batch scripts:  
+Here is a link to a tutorial on how to write and run batch scripts: https://youtu.be/1B6bqRXtxoU
 
 Here are the help pages for specifying the parameters of your batch job: 
 
