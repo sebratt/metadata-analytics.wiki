@@ -4,7 +4,7 @@ The driving objective of the project is to help scientists do better, more equit
 # Projects
 The current projects use big metadata from GenBank and other large open research databases to understand the scholarly communication process, knowledge diffusion, and activity related to the evolution of scientific ideas, collaboration and intellectual networks, and use/impact metrics for datasets.
 
-## 1. **Mapping the Global "Supply Chain" of Genomics Research Datasets** <!-- Quantifying "Skew" in the Global Production -->
+## 1. **Mapping the Global "Supply Chain" of Genomics Research Datasets** <!-- Quantifying "Skew" in the Global Production of Scholarly Datasets-->
 
 Datasets are produced by scientists all over the world, who deposit data to international research data repositories. The datasets are then (re)used to pursue scientific knowledge, develop scientific innovations, and shape the allocation of resources to support further discovery. However: the infrastructures for producing and sharing data are skewed toward western nations who possess the resources and historical cyberinfrastructure (e.g. computing systems, data repositories) to produce and share research data. Drawing from a novel source of data, the ['big metadata' ](https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/pra2.2017.14505401005) from GenBank, this project describes the volume of data produced by geographic regions and analyzes the international distribution of labor on datasets in biomedical research and genomics. We also take a critical perspective in this project to focus on power and influence of gatekeepers and industry actors on shaping the production and diffusion of knowledge in data-intensive science. 
 * `Data`: GenBank, NCBI Taxonomy, S&T capacity index
@@ -18,6 +18,14 @@ Do flat teams with computational-domain expertise accelerate science? The compos
 * `Skills/tools preferred`: python, R, linux, statistics, data visualization
 * `Skills you will learn`: Social network analysis, visualization in R and gephi
 
+## 3. **AI in Libraries, Archives, Museums, and Galleries**
+How do libraries adopt and adapt to emerging technologies? In this project, we are conducting interviews and focus groups with scholars (e.g., LIS researchers), technologists (e.g., IT staff), developers (e.g., research software engineers, AI software engineers), and information professionals (e.g., archivists, E-learning librarians) to address the recent call for empirical studies of why and how GLAMs are adopting AI tools, due to a “there is a lack of research on the application of AI in libraries, especially in the context of its actual implementation” [(Borgohain et al., 2022)](https://www.zotero.org/google-docs/?55ZUQ4). In the actual implementation, how do decisionmakers influence what types of AI are adopted, and how quickly, and how checks on whether they are working (e.g. practically and ethically)? 
+
+* `Methods`: Interview, Focus group, content analysis
+* `Research interests preferred`: AI for data management, adoption of innovations, sociology, information science
+* `Skills you will learn`: qualitative research methods, grounded theory methodology 
+
+  
 <!-- ## 3. **Topic-switching: How does intellectual migration impact knowledge production and scientific careers?** -->
 
 <!-- We are not going to understand the full range of factors influencing why scientists change their topics. But: we can look at structural patterns, and use their network position to understand its influence successful topic-switching scientists. During pandemics, scientists may leave a topic to work on an urgent social issue (mis/disinformation) or public health crisis (COVID-19). What structural and methodological factors influence the successful "pivot" to avoid the pivot penalty in scientists careers? What are the impacts of topic-switching en mass on the distribution of scientific knowledge production? In this project, we use computational and bibliometric methods to analyze the social networks and scientific products of scientists to examine the network antecedents and impacts on scientific knowledge. We also investigate if topic-switching increases the "[Collaboration Capacity (CC)](https://direct.mit.edu/qss/article/3/1/174/109459/The-structural-shift-and-collaboration-capacity-in)" of scientists (i.e., gaining new collaborators).
