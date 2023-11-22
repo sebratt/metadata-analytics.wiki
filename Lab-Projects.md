@@ -39,7 +39,7 @@ We can measure the relationship of social network position, collaboration dynami
 
 ## 4. Humility in Inquiry: Measuring Humbleness in Scientific Text
 
-Science epitomizes organized skepticism towards others’ work and one’s own and is thus an ideal site to examine organizational forces that cultivate Humility in Inquiry (HI).  pursue a collaborative, two-phase research project. We will develop a text-based computational measure of “Humility in Inquiry” (HI) in a two-phase project: The goal of Phase 1 is to use computational approaches to develop and validate multiple text-based measures of HI at the level of the journal article. The goal of Phase 2 is to understand how HI manifests across different socio-technical contexts — namely open science, gender, and national culture
+Science epitomizes organized skepticism towards others’ work and one’s own and is thus an ideal site to examine organizational forces that cultivate Humility in Inquiry (HI). Pursuing a collaborative, two-phase research project, we will develop a text-based computational measure of “Humility in Inquiry” (HI) in a two-phase project: The goal of Phase 1 is to use computational approaches to develop and validate multiple text-based measures of HI at the level of the journal article. The goal of Phase 2 is to understand how HI manifests across different socio-technical contexts — namely open science, gender, and national culture
 
 We will develop classifiers to identify types of HI from language that: recognizes the limits of one’s knowledge gives credit where credit is due expresses deference to others’ inquiries. After validating the HI measure, we will use it to address three questions:
 
