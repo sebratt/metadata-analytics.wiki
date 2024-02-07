@@ -1,4 +1,4 @@
-The metadata analytics projects currently underway can be found here. The projects can be classified into three main focus areas within metadata analytics: [practices, archives, and metrics](https://docs.google.com/presentation/d/1Pa9pvtrGRKsrqa8SjDBPgVavpFse4Ij4HWVKR4ujq2Q/present?slide=id.gfe7925645c_0_0). 
+The metadata analytics projects currently underway can be found here. The projects are classified into three main focus areas within metadata analytics: [practices, archives, and metrics](https://docs.google.com/presentation/d/1Pa9pvtrGRKsrqa8SjDBPgVavpFse4Ij4HWVKR4ujq2Q/present?slide=id.gfe7925645c_0_0). 
 The driving objective of the project is to help scientists do better, more equitable science and to support long-term research data sustainability, that is, the development of infrastructures to manage data to make it more discoverable, findable, accessible, interoperable, and reproducible ([FAIR](https://www.nature.com/articles/sdata201618)) and produce data with collective-benefit, authority to control, responsibility, and ethics ([CARE](https://www.gida-global.org/care)).   
 
 # Projects
